@@ -1,5 +1,7 @@
 # FiveM: Failed to load script / 'end' expected (erro de sintaxe)
 
+🇺🇸 [Read in English](en/erro-de-sintaxe-failed-to-load-script.md)
+
 **Mensagem no console/tela:**
 
 ```

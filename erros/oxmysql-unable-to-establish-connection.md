@@ -1,5 +1,7 @@
 # FiveM: oxmysql unable to establish a connection to the database
 
+🇺🇸 [Read in English](en/oxmysql-unable-to-establish-connection.md)
+
 **Mensagem no console/tela:**
 
 ```

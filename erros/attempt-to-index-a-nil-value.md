@@ -1,5 +1,7 @@
 # FiveM: attempt to index a nil value (ESX / QBCore)
 
+🇺🇸 [Read in English](en/attempt-to-index-a-nil-value.md)
+
 **Mensagem no console/tela:**
 
 ```

@@ -1,5 +1,7 @@
 # 🛠️ Erros comuns do FiveM e como corrigir (em português)
 
+🇺🇸 [English version](en/README.md)
+
 Não achou o seu erro? [Envie aqui](https://github.com/kennedy-hkdv/fivem-recursos-uteis/issues/new?template=erro.md).
 
 Procure (Ctrl+F) pela mensagem que apareceu para você.

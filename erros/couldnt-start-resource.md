@@ -1,5 +1,7 @@
 # FiveM: Couldn't start resource / Could not find dependency
 
+🇺🇸 [Read in English](en/couldnt-start-resource.md)
+
 **Mensagem no console/tela:**
 
 ```

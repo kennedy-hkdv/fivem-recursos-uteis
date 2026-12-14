@@ -1,5 +1,7 @@
 # FiveM: jogadores não conseguem conectar (porta 30120)
 
+🇺🇸 [Read in English](en/jogadores-nao-conectam-porta-30120.md)
+
 **Mensagem no console/tela:**
 
 ```

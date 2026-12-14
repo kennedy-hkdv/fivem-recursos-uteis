@@ -1,5 +1,7 @@
 # FiveM: erro de chave de licença (sv_licenseKey)
 
+🇺🇸 [Read in English](en/chave-de-licenca-sv-licensekey.md)
+
 **Mensagem no console/tela:**
 
 ```

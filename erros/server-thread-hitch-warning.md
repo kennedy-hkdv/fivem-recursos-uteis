@@ -1,5 +1,7 @@
 # FiveM: server thread hitch warning (lag no servidor)
 
+🇺🇸 [Read in English](en/server-thread-hitch-warning.md)
+
 **Mensagem no console/tela:**
 
 ```

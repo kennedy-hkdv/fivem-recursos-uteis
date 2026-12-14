@@ -1,5 +1,7 @@
 # FiveM: Table doesn't exist (SQL não importado)
 
+🇺🇸 [Read in English](en/tabela-nao-existe-no-banco.md)
+
 **Mensagem no console/tela:**
 
 ```

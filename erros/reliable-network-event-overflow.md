@@ -1,5 +1,7 @@
 # FiveM: Reliable network event overflow (kick)
 
+🇺🇸 [Read in English](en/reliable-network-event-overflow.md)
+
 **Mensagem no console/tela:**
 
 ```

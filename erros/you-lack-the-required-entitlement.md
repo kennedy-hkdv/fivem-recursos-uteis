@@ -1,5 +1,7 @@
 # FiveM: You lack the required entitlement (script com escrow)
 
+🇺🇸 [Read in English](en/you-lack-the-required-entitlement.md)
+
 **Mensagem no console/tela:**
 
 ```

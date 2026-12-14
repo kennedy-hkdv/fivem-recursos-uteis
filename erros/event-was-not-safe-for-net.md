@@ -1,5 +1,7 @@
 # FiveM: event was not safe for net
 
+🇺🇸 [Read in English](en/event-was-not-safe-for-net.md)
+
 **Mensagem no console/tela:**
 
 ```

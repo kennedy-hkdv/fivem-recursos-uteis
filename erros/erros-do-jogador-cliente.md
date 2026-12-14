@@ -1,5 +1,7 @@
 # FiveM não abre: erros do jogador (DLL, splash, ROS, adhesive)
 
+🇺🇸 [Read in English](en/erros-do-jogador-cliente.md)
+
 **Mensagem no console/tela:**
 
 ```

@@ -1,5 +1,7 @@
 # FiveM: mouse preso na NUI ou callback que não responde (403 / 404)
 
+🇺🇸 [Read in English](en/nui-travada-ou-callback-nao-responde.md)
+
 **Mensagem no console/tela:**
 
 ```

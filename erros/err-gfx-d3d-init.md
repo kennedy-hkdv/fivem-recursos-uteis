@@ -1,5 +1,7 @@
 # FiveM: ERR_GFX_D3D_INIT
 
+🇺🇸 [Read in English](en/err-gfx-d3d-init.md)
+
 **Mensagem no console/tela:**
 
 ```

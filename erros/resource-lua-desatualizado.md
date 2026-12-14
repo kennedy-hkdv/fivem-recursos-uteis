@@ -1,5 +1,7 @@
 # FiveM: __resource.lua antigo / sem fx_version
 
+🇺🇸 [Read in English](en/resource-lua-desatualizado.md)
+
 **Mensagem no console/tela:**
 
 ```

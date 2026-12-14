@@ -1,5 +1,7 @@
 # FiveM: No such export in resource
 
+🇺🇸 [Read in English](en/no-such-export.md)
+
 **Mensagem no console/tela:**
 
 ```
