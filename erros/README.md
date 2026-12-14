@@ -1,5 +1,7 @@
 # 🛠️ Erros comuns do FiveM e como corrigir (em português)
 
+Não achou o seu erro? [Envie aqui](https://github.com/kennedy-hkdv/fivem-recursos-uteis/issues/new?template=erro.md).
+
 Procure (Ctrl+F) pela mensagem que apareceu para você.
 
 | Mensagem | Solução |
@@ -15,6 +17,12 @@ Procure (Ctrl+F) pela mensagem que apareceu para você.
 | `Reliable network event overflow` | [FiveM: Reliable network event overflow (kick)](reliable-network-event-overflow.md) |
 | `The requested NUI callback was forbidden.` | [FiveM: mouse preso na NUI ou callback que não responde (403 / 404)](nui-travada-ou-callback-nao-responde.md) |
 | `Error loading component xyz.dll` | [FiveM não abre: erros do jogador (DLL, splash, ROS, adhesive)](erros-do-jogador-cliente.md) |
+| `SCRIPT ERROR: attempt to call a nil value (global 'MinhaFuncao')` | [FiveM: attempt to call a nil value](attempt-to-call-a-nil-value.md) |
+| `Failed to load script server.lua.` | [FiveM: Failed to load script / 'end' expected (erro de sintaxe)](erro-de-sintaxe-failed-to-load-script.md) |
+| `Resource NOME does not specify an `fx_version` in fxmanifest.lua.` | [FiveM: __resource.lua antigo / sem fx_version](resource-lua-desatualizado.md) |
+| `Table 'meubanco.users' doesn't exist` | [FiveM: Table doesn't exist (SQL não importado)](tabela-nao-existe-no-banco.md) |
+| `RAGE error: ERR_GFX_D3D_INIT` | [FiveM: ERR_GFX_D3D_INIT](err-gfx-d3d-init.md) |
+| `Failed to connect to server / connection timed out` | [FiveM: jogadores não conseguem conectar (porta 30120)](jogadores-nao-conectam-porta-30120.md) |
 
 > Guias montados a partir da documentação (quando citada) e da prática comum da comunidade. Faça backup antes de alterar o servidor.
 
