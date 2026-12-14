@@ -12,6 +12,12 @@
 
 ---
 
+## 🚨 Deu erro no FiveM?
+
+➡️ **[Erros comuns do FiveM e como corrigir](erros/README.md)**: 11 guias em português, buscáveis pela mensagem do console.
+
+---
+
 ## 📖 Documentação oficial
 
 | Recurso | Descrição |
